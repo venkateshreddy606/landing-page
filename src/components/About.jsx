@@ -1,0 +1,35 @@
+import React from 'react'
+import aboutImage from "../assets/about.webp"
+const About = () => {
+  return (
+    <section className='max-w-7xl mx-auto border-b-2 mt-20' id='about'>
+        <h2 className='text-xl lg:text-3xl tracking-tight text-center uppercase mb-12 mx-4'>
+            About
+        </h2>
+        <div className='flex flex-col items-center lg:space-x-8 mx-4 mb-20'>
+            <div className='mb-8 lg:mb-0'>
+                <img src={aboutImage} alt='About VastuSpaze' className='w-full h-auto'/>
+                <p className="text-lg lg:text-3xl 
+              font-extralight 
+              text-center lg:text-left 
+              max-w-5xl mx-auto mt-8">
+
+                    At VastuSpaze,we believe in transforming houses into dream homes.
+                    with a passion for design and a commtiment to quality, our team of 
+                    skilled proffessionals has been dedicated to delivering exceptional
+                    renovation services for over a decade. We specialized in creating 
+                    beautiful, functional spaces that reflect our clients unique tastes
+                    and lifestyles. From modern kitchens and luxurious bathrooms to serene 
+                    outdoor living areas and cozy home offices, we bring our expertise to 
+                    every project, ensuring each renovation is tailored to meet your
+                    specific needs and desires. Our mission is to enhance the beauty and 
+                    funcationality of your home, making it a place where you can truly 
+                    thrive.
+                </p>
+            </div>
+        </div>
+    </section>
+  )
+}
+
+export default About
